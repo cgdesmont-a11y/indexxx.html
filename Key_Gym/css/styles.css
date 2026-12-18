@@ -1,0 +1,630 @@
+/*
+Author: Guitel Desmont
+Date: 11/16/26
+File: Style.css for Key Gym
+*/
+
+/* CSS Reset */
+body,
+header,
+nav,
+main,
+footer,
+img,
+div,
+h1,
+h2,
+h3,
+h4,
+p,
+ul,
+ol,
+section,
+article,
+aside,
+blockquote,
+dl,
+dt,
+dd,
+figure,
+figcaption {
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+/* Global Body Styling */
+body {
+    background-color: #121212;
+    color: #F6F1E7;
+    font-family: "Manrope", sans-serif;
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+
+/* Style for the Header */
+#header {
+    top: 0%;
+    background-color: #121212;
+    height: auto;
+    width: 100%;
+    text-align: center;
+    padding: 20px 0;
+}
+
+
+
+#header img {
+    width: 200px;
+    height: auto;
+    margin: 0 auto;
+}
+
+#header h1 {
+    font-family: "Montserrat", sans-serif;
+    color: #D4AF37;
+    font-size: 2.5em;
+}
+
+#header p {
+    font-family: "Manrope", sans-serif;
+    letter-spacing: 3px;
+    color: #F6F1E7;
+}
+
+/* 
+   NAVIGATION
+*/
+#nav {
+    margin-bottom: 1%;
+}
+
+/* Remove bullets and center navigation */
+#nav ul {
+    list-style-type: none;
+    text-align: center;
+}
+
+/* Navigation list items */
+#nav li {
+    font-size: 1.5em;
+    font-family: "Montserrat", sans-serif;
+    border-top: 1px solid #f6f1e7;
+}
+
+#nav li:first-child {
+    border-top: none;
+}
+
+/* Navigation links */
+#nav li a {
+    display: block;
+    color: #f6f1e7;
+    padding: 0.5em 1em;
+    text-decoration: none;
+}
+
+#nav li a:hover,
+#nav li a.active {
+    color: #D4AF37;
+    border-bottom: 2px solid #D4AF37;
+}
+
+/* Hero Section Styling */
+#hero {
+    position: relative;
+    width: 100%;
+}
+
+#hero img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    object-position: center;
+}
+
+#hero figcaption {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    text-align: center;
+    font-family: "Montserrat", sans-serif;
+    font-weight: bold;
+    font-size: 2em;
+    color: #D4AF37;
+    background-color: rgba(0, 0, 0, 0.7);
+    padding: 15px;
+    box-sizing: border-box;
+}
+
+
+/* 
+   MAIN CONTENT
+*/
+#main,
+main {
+    background-color: #121212;
+    padding: 2%;
+    font-size: 1.15em;
+    font-family: "Manrope", sans-serif;
+    color: #f6f1e7;
+}
+
+#main h2,
+#main h3,
+#main h4 {
+    font-family: "Montserrat", sans-serif;
+    color: #D4AF37;
+    margin-top: 1.25rem;
+    margin-bottom: 0.5rem;
+}
+
+#main p {
+    margin-bottom: 1rem;
+}
+
+#amenities ul {
+    margin-left: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+#training ol {
+    margin-left: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+#terms dt {
+    font-weight: bold;
+    color: #D4AF37;
+    margin-top: 1rem;
+}
+
+#terms dd {
+    margin-left: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.tel-link {
+    background-color: #556B2F;
+    padding: 2%;
+    margin: 1rem auto;
+    width: 80%;
+    text-align: center;
+    border-radius: 5px;
+}
+
+aside {
+    background-color: #1E1E1E;
+    padding: 1.5rem;
+    margin: 2rem 0;
+    border-left: 4px solid #556B2F;
+    border-radius: 8px;
+    text-align: center;
+}
+
+aside blockquote {
+    font-style: italic;
+    font-size: 1.2em;
+    color: #F6F1E7;
+    margin: 1rem 0;
+}
+
+.tel-link a {
+    color: #f6f1e7;
+    text-decoration: none;
+    font-size: 1.5em;
+    display: block;
+}
+
+.hours {
+    margin-left: 10%;
+}
+
+/* allsection class stlying */
+.allsection {
+    background-color: #1E1E1E;
+    padding: 1.5rem;
+    margin: 1.5rem 0;
+    border-radius: 8px;
+    border-left: 4px solid #D4AF37;
+    box-sizing: border-box;
+}
+
+/* 
+   ACTION TEXT
+*/
+.action {
+    font-size: 1.35em;
+    color: #d4af37;
+    font-weight: bold;
+    text-shadow: 5px 5px 8px #000000;
+}
+
+/*
+   FRAMES & CARDS
+*/
+.frame {
+    position: relative;
+    max-width: 450px;
+    margin: 2% auto;
+}
+.frame img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+#trainers figure img,
+#membership figure img {
+    width: 100%;
+    max-width: 650px;
+    height: 350px;
+    object-fit: cover;
+    margin: 0 auto;
+    border-radius: 8px;
+}
+
+.pic-text {
+    position: absolute;
+    bottom: 0;
+    background: rgba(212, 175, 55, 0.295);
+    width: 100%;
+    color: #f6f1e7;
+    text-align: center;
+    padding: 20px;
+    font-family: "Manrope", sans-serif;
+    font-size: 1.5em;
+    font-weight: bold;
+    box-sizing: border-box;
+}
+
+.programs,
+.trainer-card {
+    background-color: #1E1E1E;
+    padding: 1.25rem;
+    border-radius: 8px;
+    border: 1px solid #d4af37;
+}
+  .programs img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-bottom: 1rem;
+}
+.free-trial-link {
+    display: inline-block;
+    background-color: #556B2F;
+    color: #F6F1E7;
+    padding: 0.6rem 1.25rem;
+    margin-top: 0.75rem;
+    border-radius: 6px;
+    text-decoration: none;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 600;
+}
+
+.free-trial-link:hover {
+    background-color: #D4AF37;
+    color: #121212;
+}
+
+
+.trainer-btn,
+#show-all-btn {
+    margin-top: 0.75rem;
+    padding: 0.6rem 1.25rem;
+    border: none;
+    border-radius: 6px;
+    background-color: #d4af37;
+    color: #121212;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.trainer-btn:hover,
+#show-all-btn:hover {
+    background-color: #f6f1e7;
+}
+
+#reset-btn:hover {
+    background-color: #555;
+}
+
+#form-message {
+    font-weight: bold;
+    text-align: center;
+    margin-top: 1rem;
+    color: #D4AF37;
+}
+/* 
+   ROUNDED IMAGES & EXTERNAL LINKS
+*/
+.round {
+    border-radius: 8px;
+}
+
+.external-link {
+    color: #d4af37;
+    font-weight: bold;
+    text-decoration: none;
+}
+#membership iframe {
+    width: 100%;
+    height: 350px;
+    border: 0;
+    border-radius: 8px;
+    margin-top: 1rem;
+    display: block;
+}
+
+/* 
+   FOOTER
+*/
+#footer {
+    clear: both;
+    padding: 1.5rem 0;
+    border-top: 1px solid #333;
+}
+
+#footer p {
+    text-align: center;
+    font-size: 0.85em;
+    color: #f6f1e7;
+    padding: 0.25rem 1em;
+}
+
+#footer a {
+    color: #d4af37;
+    text-decoration: none;
+}
+
+#footer .social {
+    text-align: center;
+    margin: 0.5rem 0;
+}
+
+#footer .social a {
+    margin: 0 0.75rem;
+}
+
+/* 
+   TABLE STYLING (HOURS & SCHEDULE)
+*/
+table {
+    border: 1px solid #d4af37;
+    border-collapse: collapse;
+    margin: 1rem auto;
+    width: 100%;
+}
+
+caption {
+    font-size: 1.5em;
+    font-weight: bold;
+    padding: 1%;
+}
+
+th,
+td {
+    border: 1px solid #d4af37;
+    padding: 0.75rem 1rem;
+    text-align: left;
+}
+
+th {
+    background-color: #1E1E1E;
+    color: #D4AF37;
+    font-size: 1.15em;
+}
+
+tr:nth-child(odd) {
+    background-color: #121212;
+}
+
+tr:nth-child(even) {
+    background-color: #1E1E1E;
+}
+
+/* 
+   GYM POLICIES SECTION (REGISTER PAGE)
+*/
+#gym-policies {
+    width: 90%;
+    max-width: 1000px;
+    margin: 2rem auto;
+    padding: 1.5rem;
+    background-color: #1E1E1E;
+    border-left: 4px solid #d4af37;
+    border-radius: 6px;
+    color: #f6f1e7;
+}
+
+#gym-policies h2 {
+    text-align: center;
+    color: #d4af37;
+    font-family: "Montserrat", sans-serif;
+    margin-bottom: 1rem;
+}
+
+#gym-policies ul {
+    margin-left: 1.5rem;
+}
+
+#gym-policies li {
+    margin-bottom: 0.5rem;
+}
+
+/* 
+   REGISTRATION FORM (REGISTER PAGE)
+*/
+#membership-registration {
+    width: 90%;
+    max-width: 1000px;
+    margin: 2rem auto;
+}
+
+#membership-registration h2 {
+    text-align: center;
+    font-family: "Montserrat", sans-serif;
+    color: #d4af37;
+    margin-bottom: 1.5rem;
+}
+
+#registration-form {
+    width: 100%;
+    margin: 0 auto;
+    padding: 1.5rem;
+    box-sizing: border-box;
+    background-color: #1E1E1E;
+    border-radius: 8px;
+}
+
+#registration-form fieldset {
+    min-width: 0;
+    padding: 20px;
+    margin-bottom: 1.5rem;
+    border: 1px solid #d4af37;
+    border-radius: 6px;
+    text-align: left;
+}
+
+#registration-form fieldset legend {
+    font-family: "Montserrat", sans-serif;
+    color: #d4af37;
+    font-size: 1.15em;
+    font-weight: 600;
+    padding: 0 0.5rem;
+}
+
+#registration-form label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 6px;
+    font-family: "Manrope", sans-serif;
+    color: #f6f1e7;
+}
+
+/* Keep radio and checkbox labels inline next to their inputs */
+#registration-form input[type="radio"] + label,
+#registration-form input[type="checkbox"] + label {
+    display: inline-block;
+    margin-top: 0.5rem;
+    margin-right: 1rem;
+}
+
+#registration-form input:not([type="radio"]):not([type="checkbox"]):not([type="submit"]):not([type="reset"]),
+#registration-form select,
+#registration-form textarea {
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    font-family: "Manrope", sans-serif;
+    font-size: 1em;
+    border: 1px solid #d4af37;
+    border-radius: 4px;
+    background-color: #121212;
+    color: #f6f1e7;
+}
+
+#registration-form input[type="radio"],
+#registration-form input[type="checkbox"] {
+    width: auto;
+    margin-right: 8px;
+    accent-color: #d4af37;
+}
+
+#register-btn,
+#reset-btn {
+    padding: 12px 30px;
+    margin: 15px 10px 0 0;
+    border: none;
+    border-radius: 8px;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 600;
+    font-size: 1em;
+    cursor: pointer;
+}
+
+#register-btn {
+    background-color: #d4af37;
+    color: #121212;
+}
+
+#register-btn:hover {
+    background-color: #f6f1e7;
+}
+
+#reset-btn {
+    background-color: #333;
+    color: #f6f1e7;
+}
+
+#reset-btn:hover {
+    background-color: #555;
+}
+
+/* 
+   MOBILE BASE VIEWPORT (Below 768px: Single Column)
+*/
+.tablet-desktop {
+    display: none;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+/* 
+   TABLET VIEWPORT (768px and above: Two Columns)
+*/
+@media screen and (min-width: 768px) {
+    .mobile {
+        display: none;
+    }
+
+    .tablet-desktop {
+        display: block;
+    }
+
+    #nav li {
+        display: inline-block;
+        border-top: none;
+    }
+
+    .grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    .frame {
+        margin: 0;
+    }
+}
+
+/* 
+   DESKTOP VIEWPORT (1024px and above: Expanded Layout)
+*/
+@media screen and (min-width: 1024px) {
+    #container {
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+
+    .grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 30px;
+    }
+
+    #registration-form {
+        padding: 2.5rem;
+    }
+}

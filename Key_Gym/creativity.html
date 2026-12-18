@@ -1,0 +1,176 @@
+<!Doctype html>
+<!--Template for Key Gym-->
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Key Gym classes</title>
+        <script src="javascript/script.js" defer></script>
+        <link rel="stylesheet" href="css/styles.css">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+       <link rel="icon" type="image/png" href="images/Favicon.png">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+        </head>
+        <body>
+        
+             <div id="container">   
+       
+            <header id="header">
+       <!---Website header-->
+          <a href="index.html"><img src="images/logo.png" alt="KG logo"></a>
+          <h1> Key Gym classes </h1>
+          <p> Here lies the key to Growth </p>
+           
+            </header><!--header ends-->
+            
+     <nav id="nav">
+       <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="creativity.html" class="active">Classes</a></li>
+        <li><a href="register.html">Membership</a></li>
+       </ul>
+
+     </nav><!--nav ends-->
+              <figure id="hero" class="tablet-desktop">
+        <img src="images/class_hero.jpg" alt="man lifting tire">
+         <figcaption>You are the Key</figcaption>
+              </figure> <!--hero ends-->
+    
+     <main id="main"> 
+       
+       
+       
+        <section id="training_programs">
+    <h2>Training Programs</h2>
+
+    <div class="grid">
+        <article class="programs">
+            <h3>Army Training</h3>
+            <img src="images/ropes.jpg" alt="Man exercising with battle ropes">
+            <p><strong>Discipline and functional fitness:</strong> Build tactical strength, core stability, and mental grit through military inspired conditioning.</p>
+        </article><!--Army Training close-->
+    
+        <article class="programs">
+            <h3>Cardio</h3>
+            <img src="images/cardio_bike.jpg" alt="Stationary bike">
+            <p><strong>Cardiovascular Endurance:</strong> Improve heart health and stamina through high-intensity interval training and steady state cardio exercises.</p>
+        </article><!--Cardio close-->
+    
+
+
+        <article class="programs">
+            <h3>Calisthenics</h3>
+            <img src="images/calis.jpg" alt="three doing push_ups">
+            <p><strong>Body Control and mobility:</strong> Enhance flexibility, coordination, and body awareness through bodyweight exercises.</p>
+        </article><!--Calisthenics close-->
+  
+   
+  
+        <article class="programs">
+            <h3>Equipment Training</h3>
+            <img src="images/equip.jpg" alt="equipment">
+            <p><strong>Strength Development:</strong> Use free weights and machines to build muscle and increase strength.</p>
+        </article><!--Equipment Training close-->
+    </div><!--grid close-->
+    </section><!--training-programs close-->
+  
+    <section id="trainers">
+    <h2>Meet Our Trainers</h2>
+
+    <div class="grid">
+        <article class="trainer-card">
+            <figure>
+                <img src="images/marcus.jpg" alt="Coach Marcus Vance">
+                <figcaption>Marcus Vance | Army Training Specialist</figcaption>
+            </figure>
+            <p>Marcus brings eight years of tactical conditioning experience to Key Gym, specializing in functional strength, battle rope circuits, and physical readiness prep.</p>
+            <button type="button" class="trainer-btn" data-trainer="Marcus Vance">Select Trainer</button>
+            <p><a href="register.html" class="free-trial-link">Book Free Trial Today!</a></p>
+        </article><!--trainer close-->
+
+        <article class="trainer-card">
+            <figure>
+                <img src="images/elena.jpg" alt="Coach Elena Jackson  & Miriam J">
+                <figcaption>Elena Jackson & Miriam J | Cardio &amp; Coaches</figcaption>
+            </figure>
+            <p>Elena and Miriam design high-energy cycling and interval sessions focused on boosting cardiovascular stamina, speed, and sustainable heart health for all fitness levels.</p>
+            <button type="button" class="trainer-btn" data-trainer="Elena Jackson & Miriam J">Select Trainer</button>
+            <p><a href="register.html" class="free-trial-link">Book Free Trial Today!</a></p>
+        </article><!--trainer close-->
+
+        <article class="trainer-card">
+            <figure>
+                <img src="images/chris.jpg" alt="Coach Chris Johnson">
+                <figcaption>Chris Johnson | Calisthenics &amp; Mobility Coach</figcaption>
+            </figure>
+            <p>Chris specializes in bodyweight strength training, helping members master progressive push-ups, pull-ups, and core control using gravity and natural multi-joint movement.</p>
+            <button type="button" class="trainer-btn" data-trainer="Chris Johnson">Select Trainer</button>
+            <p><a href="register.html" class="free-trial-link">Book Free Trial Today!</a></p>
+        </article><!--trainer 4 close-->
+
+       
+        <article class="trainer-card">
+            <figure>
+                <img src="images/jesus.jpg" alt="Coach Jesus Martinez">
+                <figcaption>Jesus Martinez | Strength &amp; Free Weights Coach</figcaption>
+            </figure>
+            <p>Jesus helps members master progressive bodyweight movements, free weights, and gym equipment with safe form and personalized muscle-building plans.</p>
+            <button type="button" class="trainer-btn" data-trainer="Jesus Martinez">Select Trainer</button>
+            <p><a href="register.html" class="free-trial-link">Book Free Trial Today!</a></p>
+        </article><!--trainer close-->
+    </div><!--grid close-->
+</section><!--trainers close-->
+
+
+
+
+<section id="class_shed">
+    <h2>Class Schedule</h2>
+     <p id="cs"></p>
+    <table class="schedule_t">
+        <thead>
+            <tr>
+                <th scope="col">Day</th>
+                <th scope="col">Time</th>
+                <th scope="col">Training Program</th>
+                <th scope="col">Trainer</th>
+            </tr>
+        </thead>
+        <tbody id="schedule-body">
+           
+        </tbody>
+    </table>
+     <button type="button" id="show-all-btn">Show All Classes</button>
+     <p><a href="register.html" class="free-trial-link">Book Free Trial Today!</a></p>
+</section><!--class-schedule close-->
+
+   
+
+    
+        </main><!--main close-->
+
+
+
+<footer id="footer">
+      <p>&copy; 2026 Key Gym. All rights reserved.</p>
+      <a href="mailto:YourKey@workout.com">
+      <p>YourKey@workout.com</p></a>
+      <a href="tel:18004443892">
+        <p>Call Us: 1-800-444-3892</p></a>
+        
+        <div class="social">
+        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://youtube.com" target="_blank" rel="noopener noreferrer">YouTube</a>
+    </div><!--social_media close-->
+
+    <div class="credits">
+        <p>Photos from <a href="https://www.pexels.com/search/gym/">Credits</a></p>
+        </div>
+ </footer><!--footer closer-->
+            <!--copyright notice(bottom of the page)-->
+      
+      </div><!--container closer-->
+      
+    </body>
+  </html>

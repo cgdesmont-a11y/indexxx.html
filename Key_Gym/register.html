@@ -1,0 +1,154 @@
+ <!Doctype html>
+<!--Template for Key Gym-->
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Membership Registration</title>
+        <script src="javascript/script.js" defer></script>
+        <link rel="stylesheet" href="css/styles.css">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+       <link rel="icon" type="image/png" href="images/Favicon.png">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+        </head>
+        <body>
+        
+             <div id="container">   
+       
+            <header id="header">
+       <!---Website header-->
+          <a href="index.html"><img src="images/logo.png" alt="KG logo"></a>
+          <h1> Register </h1>
+          <p> Here lies the key to Growth </p>
+           
+            </header><!--header ends-->
+    
+    <nav id="nav">
+       <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="creativity.html">Classes</a></li>
+        <li><a href="register.html" class="active">Membership</a></li>
+       </ul>
+
+     </nav><!--nav ends-->
+              <figure id="hero" class="tablet-desktop">
+        <img src="images/sign_up.jpg" alt="Dumbells-closeUp">
+         <figcaption>You are the Key</figcaption>
+              </figure> <!--hero ends-->
+    
+     <main id="main"> 
+   
+   <section id="membership-registration">
+    <h2>Join Key Gym</h2>
+
+    <form id="registration-form">
+        <fieldset>
+            <legend>Personal Information</legend>
+
+            <label for="first-name">First Name:</label>
+            <input type="text" id="first-name" name="first_name" placeholder="e.g., Guitel" required>
+
+            <label for="last-name">Last Name:</label>
+            <input type="text" id="last-name" name="last_name" placeholder="e.g., Desmont" required>
+
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" name="email" placeholder="guitel@example.com" required>
+
+            <label for="phone">Phone Number:</label>
+            <input type="tel" id="phone" name="phone" placeholder="1-800-555-0199" required>
+        </fieldset>
+
+        <fieldset>
+            <legend>Membership Options</legend>
+
+            <input type="radio" id="monthly" name="membership" value="monthly" required>
+            <label for="monthly">Monthly Membership</label>
+
+            <input type="radio" id="annual" name="membership" value="annual">
+            <label for="annual">Annual Membership</label>
+        </fieldset>
+
+        <fieldset>
+            <legend>Training Preferences</legend>
+
+            <label for="program">Training Program:</label>
+            <select id="program" name="program">
+                <option value="">Select a program</option>
+                <option value="army">Army Training</option>
+                <option value="cardio">Cardio</option>
+                <option value="calisthenics">Calisthenics</option>
+                <option value="equipment">Equipment Training</option>
+            </select>
+
+            <label for="trainer">Preferred Trainer:</label>
+            <select id="trainer" name="trainer">
+                <option value="">Select a trainer</option>
+                <option value="Marcus Vance">Marcus Vance</option>
+                <option value="Elena Jackson & Miriam J">Elena Jackson &amp; Miriam J</option>
+                <option value="Chris Johnson">Chris Johnson</option>
+                <option value="Jesus Martinez">Jesus Martinez</option>
+                <option value="No preference">No preference</option>
+            </select>
+
+            <input type="checkbox" id="free-trial" name="free_trial" value="yes">
+            <label for="free-trial">I would like to start with a free trial session</label>
+        </fieldset>
+
+        <fieldset>
+            <legend>Agreement and Registration</legend>
+
+            <section id="gym-policies">
+    <h2>Membership &amp; Facility Policies</h2>
+    <p>Please review the following guidelines before submitting your registration:</p>
+    <ul>
+    
+        <li><strong>Gym Attire:</strong> Proper athletic clothing and closed-toe athletic shoes are required in all training zones.</li>
+        <li><strong>Equipment Etiquette:</strong> Wipe down benches, cardio machines, and mats after use, and re-rack all free weights and plates when finished.</li>
+        <li><strong>Class &amp; Trainer Reservations:</strong> Arrive at least 10 minutes before your scheduled session. Cancellations require at least 12 hours' notice.</li>
+        <li><strong>Free Trial Eligibility:</strong> First-time visitors are eligible for one complimentary trial session prior to selecting a membership.</li>
+        <li><strong>Safety &amp; Conduct:</strong> Use safety clips on barbells and treat all members and trainers with respect.</li>
+    </ul>
+</section><!--gym-policies close-->
+
+           
+            <input type="checkbox" id="terms" name="terms" required>
+            <label for="terms">I agree to the Key Gym terms and conditions</label>
+
+            <button type="submit" id="register-btn">Register Now</button>
+            <button type="reset" id="reset-btn">Reset</button>
+
+            <p id="form-message"></p>
+        </fieldset>
+    </form>
+</section><!--membership-registration close-->
+
+
+
+    
+        </main><!--main close-->
+
+
+
+<footer id="footer">
+      <p>&copy; 2026 Key Gym. All rights reserved.</p>
+      <a href="mailto:YourKey@workout.com">
+      <p>YourKey@workout.com</p></a>
+      <a href="tel:18004443892">
+        <p>Call Us: 1-800-444-3892</p></a>
+        
+        <div class="social">
+        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://youtube.com" target="_blank" rel="noopener noreferrer">YouTube</a>
+    </div><!--social close-->
+
+    <div class="credits">
+        <p>Photos from <a href="https://www.pexels.com/search/gym/">Credits</a></p>
+        </div>
+ </footer><!--footer closer-->
+            <!--copyright notice(bottom of the page)-->
+      
+      </div><!--container closer-->
+      
+    </body>
+  </html>
